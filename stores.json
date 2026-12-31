@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T10:19:30Z",
+  "updated_at": "2026-12-31T10:00:29Z",
   "source": "scraper",
   "malls": [
     {
@@ -13,7 +13,7 @@
       "city": "יהוד"
     }
   ],
-  "count": 288,
+  "count": 289,
   "stores": [
     {
       "id": "8fb877d6e6",
@@ -4281,6 +4281,19 @@
       "hours": null,
       "aliases": [],
       "image": "https://static.wixstatic.com/media/5e039a_176f701e677c4b8ab917c4a7ef9bad7a~mv2.png/v1/fill/w_230,h_230,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/%D7%A6%D7%9E%D7%A6%D7%9D.png",
+      "url": "https://www.hadar-mall.co.il/hadar-mall-stores"
+    },
+    {
+      "id": "d80e5367f1",
+      "name": "רבוע כחול נדל״ן, מעבר לאתר החברה",
+      "mall": "קניון הדר ירושלים",
+      "mall_key": "hadar",
+      "floor": null,
+      "category": "כללי",
+      "phone": null,
+      "hours": null,
+      "aliases": [],
+      "image": "https://static.wixstatic.com/media/5e039a_7398198e8a4149179bad0b25856b54c4~mv2.png/v1/fill/w_218,h_84,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/%D7%9C%D7%95%D7%92%D7%95%20%D7%A9%D7%A7%D7%95%D7%A3%20%D7%A2%D7%91%D7%A8%D7%99%D7%AA.png",
       "url": "https://www.hadar-mall.co.il/hadar-mall-stores"
     }
   ]
